@@ -33,3 +33,7 @@ Thumbs.db
 .idea/
 *.sublime-project
 *.sublime-workspace
+
+# Agent instruction files (kept locally only)
+CLAUDE.md
+AGENTS.md
